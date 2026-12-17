@@ -1,0 +1,13 @@
+Grading Policy
+
+Marks: each course is marked out of 100: assignments 20, midterm exam 30, final exam 50.
+
+Letter grades: A is 90 to 100. B is 80 to below 90. C is 70 to below 80. D is 60 to below 70. F is below 60.
+
+Passing grade: the minimum passing grade is 60 out of 100.
+
+Failed courses: a student who fails a course must repeat it.
+
+Academic probation: a student whose cumulative GPA is below 2.0 is placed on academic probation.
+
+Dean's List: students with a semester GPA of 3.7 or higher are placed on the Dean's List.

@@ -1,0 +1,22 @@
+student_id,student_name,course,assignment,midterm,final
+S001,Lina Hart,Python Programming,19,28,47
+S001,Lina Hart,Databases,18,27,46
+S002,Omar Vale,Python Programming,16,25,42
+S003,Maya Frost,Python Programming,14,21,37
+S004,Adam Reed,Python Programming,9,13,24
+S005,Nora Quill,Python Programming,13,19,31
+S006,Yusuf Lane,Databases,20,29,48
+S007,Sara Moss,Databases,17,24,40
+S008,Karim Stone,Databases,12,20,34
+S009,Hana Brook,Databases,8,15,27
+S010,Ziad North,Databases,15,23,39
+S011,Farah Dune,Networks,18,28,45
+S012,Tariq Wells,Networks,11,18,33
+S013,Mona Pike,Networks,10,12,22
+S014,Ramy Cole,Networks,16,24,41
+S015,Dina Ash,Networks,14,22,36
+S016,Sami Birch,Statistics,19,27,46
+S017,Laila Fox,Statistics,13,20,30
+S018,Hadi Crane,Statistics,7,14,21
+S019,Rana Sol,Statistics,15,26,43
+S020,Nabil Ford,Statistics,12,18,28
